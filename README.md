@@ -1,6 +1,6 @@
 # 🏠 Airbnb Regulation Impact (Paris) & Data Analysis
 
-**By Shubham Pawar**
+**By Aanchal Gangwani**
 
 ---
 
@@ -15,17 +15,17 @@ This project delivers a detailed analysis of Airbnb listing trends and pricing d
 ---
 ## Project Link
 
-[AirBnB Impact of Regulations](https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/AirBnB_regulation_impact.ipynb)
+[AirBnB Impact of Regulations](https://github.com/aanchalgangwani1307/python_AirBnB_DA/blob/main/AirBnB_regulation_impact.ipynb)
 
 ## 🛠️ Tools Used
 
 <div style="display: flex; align-items: center; justify-content: center; gap: 30px; background-color: #f5f5f5; padding: 15px; border-radius: 10px; flex-wrap: wrap;">
 
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/Jupyter.svg?raw=true" alt="Jupyter Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/pandas.png?raw=true" alt="Pandas Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/numpy.png?raw=true" alt="NumPy Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/matplotlib.png?raw=true" alt="Matplotlib Logo" width="70"/>
-  <img src="https://github.com/mjshubham21/AirBnB_Python_Project/blob/main/assets/seaborn.svg?raw=true" alt="Seaborn Logo" width="120"/>
+  <img src="https://github.com/aanchalgangwani1307/python_AirBnB_DA/blob/main/assets/Jupyter.svg" alt="Jupyter Logo" width="70"/>
+  <img src="https://github.com/aanchalgangwani1307/python_AirBnB_DA/blob/main/assets/pandas.png?raw=true" alt="Pandas Logo" width="70"/>
+  <img src="https://github.com/aanchalgangwani1307/python_AirBnB_DA/blob/main/assets/numpy.png?raw=true" alt="NumPy Logo" width="70"/>
+  <img src="https://github.com/aanchalgangwani1307/python_AirBnB_DA/blob/main/assets/matplotlib.png?raw=true" alt="Matplotlib Logo" width="70"/>
+  <img src="https://github.com/aanchalgangwani1307/python_AirBnB_DA/blob/main/assets/seaborn.svg?raw=true" alt="Seaborn Logo" width="120"/>
 
 </div>
 
